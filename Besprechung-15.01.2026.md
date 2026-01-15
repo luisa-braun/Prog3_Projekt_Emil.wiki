@@ -1,0 +1,6 @@
+- Kanban Board User Stories ist erstellt
+- Kanban Board "Technische Tasks" ist erstellt > beinhaltet technische Umsetzungen und Anforderungen an die Projektabgabe
+- Aufgaben der Technischen Tasks wurden verteilt
+
+nächste Besprechung: Sa. 17.01.2026
+To Dos: Kanban Boards durchgehen und User Stories aufteilen
