@@ -25,7 +25,7 @@ NICHT!!:
 - Feature-Parade, lange Menü-Navigation oder "Terminal-Rundreise", Erklären statt Zeigen
 - "Das würde auch noch funktionieren..." - ohne Nachweis
 
-# Architektur & Design (5 min)
+# Architektur & Design (5 min) > Sebastian
 - [ ] kleine Architekturskizze zeigen (1 Folie reicht)
 - [ ] Haupverantwortlichkeiten der Bausteine zeigen, z.B.:
    - [ ] UI (CLI/TUI)
@@ -60,7 +60,7 @@ QUALITÄT VOR QUANTITÄT: Lieber ein Beispiel sauber (Vorher > Maßnahme > Nachh
 Ideal im direkten Zusammenhang mit einem "Aha-Moment"
 "Wir wollten X verbessern (Refactoring) - Tests haben uns dabei abgesichert"
 
-# Automatisierung mit Maven und CI (4 min)
+# Automatisierung mit Maven und CI (4 min) > Luisa
 - [ ] Diese Nachweise müssen sichtbar werden:
   - [ ] mvn clean test läuft fehlerfrei (lokal)
   - [ ] CI baut und testet automatisch (Github Actions)
