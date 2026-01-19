@@ -8,3 +8,5 @@ Themen:
 * aktueller Commit entspricht nicht der Maven Struktur!
   > überarbeitet und angepasst mit Commit vom 19.01.2026 > Maven Struktur + Github Actions sind jetzt sauber aufgebaut
 
+Hausaufaben:
+- Siehe Zuordnung Kanban Boards
