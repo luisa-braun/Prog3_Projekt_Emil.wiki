@@ -1,5 +1,5 @@
 - UserInterface: kümmert sich um ALLE Inputs und Outputs die von oder für den user sind.
-- Databank: behandelt alle Datenbankzugriffe. Läd bei jeder Anfrage die Daten neu aus der datenbank (Erweiterbarkeit). Gibt beispielsweise eine nach ID sortierte liste aller mitarbeiter zurück.
+- Database: behandelt alle Datenbankzugriffe. Läd bei jeder Anfrage die Daten neu aus der datenbank (Erweiterbarkeit). Gibt beispielsweise eine nach ID sortierte liste aller mitarbeiter zurück.
 - Datavalidation: statische klasse mit methoden die sicherstellen das Variablen nur sinnige Werte haben können (zBs eine methode stringNotEmpty()) (womöglich ersetzbar durch Bibliothek).
 - Worker: reine Daten klasse die Mitarbeiter symbolisiert
 - Shift: representiert eine Arbeitsschicht und hält daten wie Wochentag, Länge, Anfangs- und Endzeitpunkt, Arbeit
