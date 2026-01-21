@@ -1,0 +1,1 @@
+- Exec Maven Plugin: reicht mvn exec:java? mvn exec:exec wäre dafür da, externe tools auszuführen, aber das brauchen wir ja nicht?
