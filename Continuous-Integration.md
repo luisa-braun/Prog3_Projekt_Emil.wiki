@@ -1,4 +1,5 @@
 # Umsetzung Github Workflow
+- Es wird nicht auf separaten Branches gearbeitet, sondern direkt auf die Main gepusht
 - Github Workflow Datei wurde unter .github/workflows angelegt
 - bei jedem push und pull request wird auf merge Konflikte geprüft und evtl. commits zurückgewiesen
 - bei erfolgreichem push läuft mvn verify durch
