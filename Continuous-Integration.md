@@ -3,7 +3,7 @@
 - bei jedem push und pull request wird auf merge Konflikte geprüft und evtl. commits zurückgewiesen
 - bei erfolgreichem push läuft mvn verify durch
 
-# Code
+# Code (.github/workflows/java-ci.yml)
 ```
 name: Java CI with Maven
 
