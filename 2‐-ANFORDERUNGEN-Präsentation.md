@@ -4,6 +4,7 @@
 - [ ] Welches Problem?
 - [ ] Welcher Mehrwert?
 - [ ] Fokus: Top-3 Use-Cases
+
 ... + Was bewusst NICHT umgesetzt wurde - mit Begründung
 
 
@@ -12,6 +13,7 @@ Kurz zeigen:
 - [ ] README.md: Setup, Start und Beispiele (Schnelleinstieg)
 - [ ] Start per Kommando (nicht IDE-abhängig), z.B. über Maven Exec Plugin
 - [ ] Build-Integrität: mvn clean test läuft fehlerfrei
+
 **Wenn Drittpersonen das Projekt nicht in 3 Minuten starten können, ist es kein "fertiges" Gesamtwerk**
 
 # Live-Demo (5 min) - Nur Beweis, nicht die Show
@@ -33,6 +35,7 @@ NICHT!!:
    - [ ] Domain (Geschäftsregeln)
    - [ ] Persistenz (Repository/DAO)
 - [ ] Antworten auf die Fragen:
+
 - Wo liegen die Geschäftsregeln - und warum dort?
 - Wie verhindern Sie, dass UI und Persistenz Ihre Domain "verschmutzen"?
 - Was macht Ihre Architektur testbar (Entkopplung, klare Schnittstellen)
@@ -57,6 +60,7 @@ QUALITÄT VOR QUANTITÄT: Lieber ein Beispiel sauber (Vorher > Maßnahme > Nachh
 -  [ ] Zeigen Sie 1-2 aussagekräftige Tests:
   - [ ] Ein Test für eine zentrale Regel (Domänenregel)
   - [ ] Ein Test für einen Randfall / Fehlerfall
+
 Ideal im direkten Zusammenhang mit einem "Aha-Moment"
 "Wir wollten X verbessern (Refactoring) - Tests haben uns dabei abgesichert"
 
@@ -65,6 +69,7 @@ Ideal im direkten Zusammenhang mit einem "Aha-Moment"
   - [ ] mvn clean test läuft fehlerfrei (lokal)
   - [ ] CI baut und testet automatisch (Github Actions)
   - [ ] Startbarkeit ist reproduzierbar (nicht IDE-abhängig)
+
 Interpretation:
 - Automatisierung ist Ihre "Qualitätsgatter": Sie merken früh, wenn etwas kippt
 - CI ist nicht Deko - sie schützt Sie vor Überraschungen kurz vor Abgabe
@@ -74,6 +79,7 @@ Interpretation:
   - [ ] Product Backlog (User Stories, Priorisierung)
   - [ ] Kanban-Board (Flow, Reihenfolge, "Was haben wir bewusst nicht gemacht?")
   - [ ] Retros / Verbesserungsworkshops (kurz, aber dokumentiert)
+
 Was gezeigt werden soll für Retros:
 - Was haben wir gut gemacht?
 - Was haben wir gelernt?
