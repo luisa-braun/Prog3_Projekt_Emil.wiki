@@ -1,5 +1,5 @@
 # Ausführung
-Maven Projekt kann jetzt direkt mit mvn exec:java ausgeführt werden
+Maven Projekt kann jetzt direkt mit **mvn exec:java** ausgeführt werden
 
 # Code
 > In der pom.xml eingefügt:
