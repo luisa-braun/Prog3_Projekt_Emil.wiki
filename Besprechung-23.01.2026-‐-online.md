@@ -12,4 +12,4 @@
 ## Planning
 - Fabi & André: Zusammenspiel/ saubere Trennung zwischen UI und Schichtplan-Informationen
 - Sebastian: Thema Datenbanken
-- Luisa: 
+- Luisa: Erstellung Arbeitsplan (Stufe 1 - Zuordnung Schichtplan und Mitarbeitende)
