@@ -5,6 +5,8 @@
 - aktuelle Ausgabe des Schichtplanes:
 <img width="851" height="913" alt="image" src="https://github.com/user-attachments/assets/ff9bc01d-146b-47c8-a9f8-ca35c723bbd6" />
 
+## moch unklar
+- IntelliJ meckert wegen JDK > in der POM ist aber eingetragen, dass wir mit 21 arbeiten, trotzdem fordert IntelliJ 25?
 
 
 ## Planning
