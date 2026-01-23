@@ -1,8 +1,13 @@
 # Kurze Besprechung
 ## aktueller Stand
 
+- heute gepusht auf die main
+- aktuelle Ausgabe des Schichtplanes:
 <img width="851" height="913" alt="image" src="https://github.com/user-attachments/assets/ff9bc01d-146b-47c8-a9f8-ca35c723bbd6" />
 
 
 
 ## Planning
+- Fabi & André: Zusammenspiel/ saubere Trennung zwischen UI und Schichtplan-Informationen
+- Sebastian: Thema Datenbanken
+- Luisa: 
