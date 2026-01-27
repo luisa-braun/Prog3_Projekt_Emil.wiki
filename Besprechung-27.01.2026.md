@@ -13,7 +13,8 @@
 
 
 # Fortschrittsbesprechung / Feedback zum Code
-
+- JOOQ ist integriert
+- noch unklar: braucht jeder sqlite?
 
 # Planning
 Aufgabenteilung:
