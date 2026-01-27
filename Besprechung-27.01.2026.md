@@ -26,3 +26,5 @@ Aufgabenteilung:
 - André: Schichtplan Template nochmal an richtige Stelle + Template für Readme-Datei
 - Fabi: Schnittstelle UI - Funktionen (> mit allen anderen absprechen)
 - Luisa: Generierung Schichtplan + PowerPoint anlegen
+
+nächste Besprechung: Freitag, 30.01.2026 16 Uhr online
