@@ -2,7 +2,7 @@ Welcome to the Prog3_Projekt_Emil wiki!
 
 # Technische Umsetzung
 
-[[4.1 Programmstruktur FlussDiagramm]]
+[[4.1_Programmstruktur FlussDiagramm]]
 
 [[4.2 ProgrammStruktur UngefähreKlassenstruktur]]
 
