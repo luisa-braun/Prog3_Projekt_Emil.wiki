@@ -13,7 +13,7 @@ TO DOs:
 - [ ] Variablen usw. auf Englisch benennen 
 - [ ] Ausgabe der Employees schöner machen (eine Zeile pro Mitarbeiter) > Fabi
 - [ ] UI delete Employees überarbeiten > Fabi
-- [ ] Stunden der Mitarbeiter müssen noch hinzugefügt werden > DB 
+- [ ] Stunden der Mitarbeiter müssen beim Erstellen von Mitarbeitern noch hinzugefügt werden > DB 
 - [ ] WorkScheduleGenerator fertig > Luisa
 - [X] Klasse Shift raus, stattdessen ShiftAssignment verwenden > wenn noch keine Mitarbeiter hinzugefügt sind, dann einfach Null > Luisa
        > Doch getrennt lassen, so ist es sauberer (und Record wiederspricht dem Gedanken, dass es veränderbar ist und Mitarbeiter hinzugefügt werden sollten)
