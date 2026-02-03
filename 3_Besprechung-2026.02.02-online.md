@@ -1,7 +1,7 @@
 # Fortschrittsbesprechung / Feedback zum Code
 - Datenbank wurde nochmal komplett überarbeitet (Test Datenbank für die Tests, sauber getrennt von tatsächlicher Datenbank)
 - an einigen Stellen wurde schon refactored
-> Bezeichnungen (Databank > Database)
+   > Bezeichnungen (Databank > Database)
 
 
 # Planning
