@@ -2,7 +2,7 @@
 ## aktueller Stand
 
 - heute gepusht auf die main
-- aktuelle Ausgabe des Schichtplanes:
+- aktuelle Ausgabe des Schichtplanes (Namen sollten hier noch nicht angegeben sein, es sollte erstmal nur das Template sein):
 <img width="851" height="913" alt="image" src="https://github.com/user-attachments/assets/ff9bc01d-146b-47c8-a9f8-ca35c723bbd6" />
 
 ## noch unklar
