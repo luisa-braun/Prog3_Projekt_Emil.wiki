@@ -15,4 +15,5 @@ TO DOs:
 - [ ] UI delete Employees überarbeiten > Fabi
 - [ ] WorkScheduleGenerator fertig > Luisa
 - [ ] Klasse Shift raus, stattdessen ShiftAssignment verwenden > wenn noch keine Mitarbeiter hinzugefügt sind, dann einfach Null > Luisa
+       > Doch getrennt lassen, so ist es sauberer (und Record wiederspricht dem Gedanken, dass es veränderbar ist und Mitarbeiter hinzugefügt werden sollten)
 - [ ] Datenbank > Sebastian
