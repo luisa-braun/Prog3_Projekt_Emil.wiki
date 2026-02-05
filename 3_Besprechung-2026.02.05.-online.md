@@ -15,6 +15,11 @@
 nichts
 
 # Fortschrittsbesprechung / Feedback zum Code
+- Code läuft
+- Ausgaben wurden alle auf Englisch angegeben (vorher war es ein Mischmasch)
+- alle Funktionalitäten funktionieren
+- mvn clean test funktioniert, auch direkt im Terminal
+- mvn exec:java läuft
 
 # Besprechung
 - Code nochmal miteinander durchgegangen und getestet
